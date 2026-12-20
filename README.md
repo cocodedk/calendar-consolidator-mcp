@@ -263,7 +263,7 @@ See `tests/` for Python tests and `tests-e2e/` for Playwright tests.
 
 ## License
 
-Apache-2.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
+MITNC-1.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
 
 See [LICENSE](LICENSE) file for details.
 
